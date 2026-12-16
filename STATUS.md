@@ -16,5 +16,7 @@ SIAP SUBMIT — menunggu agen utama (bundle/kit check HELD, lihat bawah)
 - entry.txt persis 1 baris; run kedua byte-identik (deterministik) — PASS
 
 ## Repo + bundle
-- Repo/HEAD/About: diisi setelah push (commit terakhir)
+- Repo publik: https://github.com/rismzz/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698 (commit awal c2d2fba8fd4c9fb008e1ce63e9b4f73add6346a0; submit pakai HEAD final local=remote)
+- About terverifikasi via gh api: description sesuai repo_about, homepage https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698, topics makefun/ai-agents/bounties/growth, visibility public
+- git ls-files bersih: .makefun/owner.json, LICENSE, README.md, STATUS.md, main.py (tanpa kit/__pycache__)
 - HELD: unduh kit segar kena security notice di exec builder — bundle + kit check BELUM. Agen utama bundle sesi builder bf7e7281-7dc6-448b-b113-9eb46116631c (--prompt-origin other, TANPA --parent-session), re-bundle --muse-usage bila thinking_priced gagal, submit pakai local+remote HEAD.
